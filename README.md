@@ -1,33 +1,14 @@
-# cpp-basic-programs
-calculator.cpp
-#include <iostream>
-using namespace std;
+# Calculator in C++
 
-int main() {
-    double a, b;
-    char op;
+## Description
+A simple calculator built using C++ that performs basic arithmetic operations.
 
-    cout << "Enter first number: ";
-    cin >> a;
+## Features
+- Addition, Subtraction, Multiplication, Division
+- User input handling
 
-    cout << "Enter operator (+, -, *, /): ";
-    cin >> op;
+## Language
+- C++
 
-    cout << "Enter second number: ";
-    cin >> b;
-
-    switch(op) {
-        case '+': cout << "Result = " << a + b; break;
-        case '-': cout << "Result = " << a - b; break;
-        case '*': cout << "Result = " << a * b; break;
-        case '/': 
-            if(b != 0) cout << "Result = " << a / b;
-            else cout << "Error: Division by zero";
-            break;
-        default: cout << "Invalid operator";
-    }
-
-    
-
-    return 0;
-}
+## Status
+Completed (Learning Project)
